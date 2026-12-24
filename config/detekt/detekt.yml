@@ -1,0 +1,33 @@
+# Builds on detekt's default rules; only project-specific overrides live here.
+naming:
+  FunctionNaming:
+    # Allow PascalCase @Composable functions.
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+
+style:
+  MaxLineLength:
+    maxLineLength: 140
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreEnums: true
+    # Test data is data.
+    excludes: ['**/test/**']
+  ReturnCount:
+    # Early "not available" returns read better than nesting; the parsers bail out with `?: return null`.
+    excludeGuardClauses: true
+    max: 3
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview']
+
+complexity:
+  CyclomaticComplexMethod:
+    # A `when` that maps each enum entry to one value is a table, not branching logic.
+    ignoreSimpleWhenEntries: true
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+  LongParameterList:
+    ignoreDefaultParameters: true
+    ignoreAnnotated: ['Composable']

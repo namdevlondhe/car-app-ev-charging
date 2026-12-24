@@ -1,0 +1,24 @@
+{
+  "version": 0.6,
+  "osm3s": { "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL." },
+  "elements": [
+    { "type": "node", "id": 1, "lat": 52.37, "lon": 4.90,
+      "tags": { "amenity": "charging_station", "bicycle": "yes", "socket:schuko": "4" } },
+    { "type": "node", "id": 2, "lat": 52.37, "lon": 4.90,
+      "tags": { "amenity": "charging_station", "bicycle": "yes", "socket:type2": "2", "socket:type2:output": "22 kW;11 kW" } },
+    { "type": "node", "id": 3, "lat": 52.37, "lon": 4.90,
+      "tags": { "amenity": "charging_station", "motorcar": "no", "socket:type2": "2" } },
+    { "type": "node", "id": 4, "lat": 52.37, "lon": 4.90,
+      "tags": { "amenity": "charging_station", "access": "private", "socket:type2": "2" } },
+    { "type": "node", "id": 5, "lat": 52.37, "lon": 4.90 },
+    { "type": "relation", "id": 6, "center": { "lat": 52.38, "lon": 4.91 },
+      "tags": { "amenity": "charging_station", "access": "customers", "operator": "Example Energy",
+                "socket:type2_combo": "2", "socket:type2_combo:output": "150", "socket:type1_combo": "1",
+                "socket:type1_combo:output": "50000 W", "socket:chademo": "no",
+                "addr:street": "Damrak", "addr:housenumber": "1", "addr:city": "Amsterdam" } },
+    { "type": "node", "id": 7, "lat": 52.37, "lon": 4.90,
+      "tags": { "amenity": "charging_station", "socket:type2_cable": "1", "socket:type2": "yes", "fee": "no" } },
+    { "type": "node", "id": 8, "lat": 52.37, "lon": 4.90,
+      "tags": { "amenity": "fuel", "socket:type2": "2" } }
+  ]
+}

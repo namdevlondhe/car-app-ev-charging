@@ -1,0 +1,2939 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T16:49:39Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 767201756,
+  "lat": 59.9113961,
+  "lon": 10.7271173,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity:charging": "50",
+    "fee": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1648779832,
+  "lat": 59.9107842,
+  "lon": 10.7050116,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "8",
+    "name": "Kongens p-plass Frognerkilen",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "62",
+    "socket:type2": "8",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689864,
+  "lat": 59.9103888,
+  "lon": 10.7241108,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "8",
+    "name": "Aker Brygge p-hus",
+    "opening_hours": "24/7",
+    "operator": "EuroPark AS",
+    "operator:wikidata": "Q5411568",
+    "operator:wikipedia": "no:EuroPark",
+    "parking:fee": "yes",
+    "ref:nobil": "121",
+    "socket:type2": "8",
+    "socket:type2:output": "22 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689866,
+  "lat": 59.9209771,
+  "lon": 10.7465124,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Akersveien",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "1856",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689867,
+  "lat": 59.9275950,
+  "lon": 10.7509888,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Maridalsveien",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "359",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689883,
+  "lat": 59.9075151,
+  "lon": 10.7683895,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Arups gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "1041",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689908,
+  "lat": 59.9190743,
+  "lon": 10.7111974,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Baldersgate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "60",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689921,
+  "lat": 59.9438057,
+  "lon": 10.7599637,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "11",
+    "fixme": "Position looks suspicious, should be verified on the ground. It says Moldegata 1 in source data",
+    "name": "Recharge Bjølsen Øst",
+    "opening_hours": "24/7",
+    "parking:fee": "no",
+    "ref:nobil": "42414",
+    "ref:nobil_ocpi": "NO#REC#1032",
+    "ref:recharge": "308",
+    "socket:chademo": "3",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "11",
+    "socket:type2_combo:output": "200 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689924,
+  "lat": 59.9149243,
+  "lon": 10.7536132,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Bernt Ankers gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "1059",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770689934,
+  "lat": 59.9248018,
+  "lon": 10.7446714,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Bjerregaardsgate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "83",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690069,
+  "lat": 59.9200871,
+  "lon": 10.7010777,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Eckersbergs gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "73",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690109,
+  "lat": 59.9245062,
+  "lon": 10.7230895,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Eilert Sundts gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "70",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690357,
+  "lat": 59.9282827,
+  "lon": 10.7638427,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Romsdalsgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "1834",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690392,
+  "lat": 59.9101215,
+  "lon": 10.7207925,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "12",
+    "hgv": "yes",
+    "name": "Filipstad p-plass",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "338",
+    "socket:type2": "12",
+    "socket:type2:output": "7.4 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690464,
+  "lat": 59.9286758,
+  "lon": 10.7480169,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "8",
+    "hybrid_car": "yes",
+    "name": "Fougstads gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "75",
+    "socket:type2": "8",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690551,
+  "lat": 59.9130720,
+  "lon": 10.7962344,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "10",
+    "name": "Fyrstikktorget Helsfyr",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "1075",
+    "socket:type2": "10",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690665,
+  "lat": 59.9167440,
+  "lon": 10.7479690,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "16",
+    "name": "Hammersborg torg",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "86",
+    "socket:type2": "16",
+    "socket:type2:output": "7.4 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690667,
+  "lat": 59.9134119,
+  "lon": 10.7222030,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "description": "Plasser like ved krysset til Cort Adelers gate. Pga enveiskjøring kan du ikke svinge ned fra Løkkeveien. 5 p-plasser men 6 ladeuttak. I 2010 og 2011 kåra til Oslos mest brukte ladestasjon, tidvis over 100% belegg.",
+    "fixme": "Still there? Replaced by different brand?",
+    "name": "Hansteens gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "81",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6kW",
+    "source": "nobil.no"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690857,
+  "lat": 59.9081651,
+  "lon": 10.7799553,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "description": "I enden av parkeringsplassen. Usikker p-tid, send info til post@nobil.no.",
+    "fee": "yes",
+    "fixme": "Still there? Replaced by different brand?",
+    "name": "Jordalgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "4529",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6kW",
+    "source": "nobil.no"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690867,
+  "lat": 59.9232327,
+  "lon": 10.7831482,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "12",
+    "check_date": "2025-08-28",
+    "hybrid_car": "yes",
+    "name": "Bergljots vei",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3279",
+    "socket:type2": "12",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770690888,
+  "lat": 59.9218310,
+  "lon": 10.7638648,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Kirkegårdsgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "80",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691203,
+  "lat": 59.9217686,
+  "lon": 10.7040648,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "2",
+    "name": "Lindemansgate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "61",
+    "socket:type2": "2",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691233,
+  "lat": 59.9210712,
+  "lon": 10.7308051,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "8",
+    "name": "Mauritz Hansens gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "1119",
+    "socket:type2": "8",
+    "socket:type2:output": "7.4 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691253,
+  "lat": 59.9089900,
+  "lon": 10.7359753,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "86",
+    "layer": "-1",
+    "name": "Akershus festning",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "4291",
+    "socket:type2": "86",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691364,
+  "lat": 59.9190015,
+  "lon": 10.7183521,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "8",
+    "name": "Niels Juels gate 47-51",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "yes",
+    "ref:nobil": "1125",
+    "socket:type2": "8",
+    "socket:type2:output": "7.4 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691378,
+  "lat": 59.9141206,
+  "lon": 10.7612958,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "22",
+    "description": "Tilgang og betaling med SMS eller bruk av Recharges ladekort eller Elbilforeningens ladebrikke for faktura. Mer info: https://recharge.com/no/",
+    "fee": "yes",
+    "fixme": "Still there? Replaced by different brand?",
+    "name": "Recharge Nordbygata p-hus Grønland",
+    "opening_hours": "24/7",
+    "operator": "Recharge",
+    "parking:fee": "yes",
+    "ref:nobil": "4665",
+    "ref:recharge": "1078",
+    "socket:type2": "22",
+    "socket:type2:output": "3.6kW",
+    "source": "nobil.no"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691542,
+  "lat": 59.9294678,
+  "lon": 10.7179953,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "check_date": "2025-09-02",
+    "name": "Ole Vigs gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "79",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691648,
+  "lat": 59.9213877,
+  "lon": 10.7252099,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Oscars gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "82",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691728,
+  "lat": 59.9093724,
+  "lon": 10.7541024,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "8",
+    "description": "Innkjøring til parkeringshus fra Havnegata ved siden av Thon Hotel Opera. Tilgang og betaling med SMS eller bruk av Recharges ladekort eller Elbilforeningens ladebrikke for faktura. Mer info: https://recharge.com/no/",
+    "fee": "yes",
+    "fixme": "Still there? Replaced by different brand?",
+    "name": "Recharge OnePark Oslo S",
+    "opening_hours": "24/7",
+    "operator": "Recharge",
+    "parking:fee": "yes",
+    "ref:nobil": "48",
+    "ref:recharge": "407",
+    "socket:type2": "8",
+    "socket:type2:output": "22kW",
+    "source": "nobil.no"
+  }
+},
+{
+  "type": "node",
+  "id": 1770691940,
+  "lat": 59.9371404,
+  "lon": 10.7685345,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Per Kvibergs gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "71",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770692356,
+  "lat": 59.9194789,
+  "lon": 10.7494556,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "2",
+    "name": "Rosteds gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "64",
+    "socket:type2": "2",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770692868,
+  "lat": 59.9160138,
+  "lon": 10.7416380,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "18",
+    "fee": "yes",
+    "name": "Tesla Oslo Sentrum p-hus Supercharger",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "ref:nobil": "7860",
+    "ref:supercharge_info": "OsloCentralSentrumPhusnosupercharger",
+    "ref:tesla": "OsloCentralSentrumPhusnosupercharger",
+    "ref:tesla2": "55543",
+    "socket:type2_combo": "18",
+    "socket:type2_combo:output": "250 kW",
+    "website": "https://www.tesla.com/findus/location/supercharger/OsloCentralSentrumPhusnosupercharger"
+  }
+},
+{
+  "type": "node",
+  "id": 1770693078,
+  "lat": 59.9223575,
+  "lon": 10.7601289,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Sofienberggata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "yes",
+    "ref:nobil": "1145",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770693297,
+  "lat": 59.9265569,
+  "lon": 10.7560149,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Steenstrups gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "225",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770693364,
+  "lat": 59.9471940,
+  "lon": 10.7736481,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "5",
+    "description": "Plassert i P2 i P-huset nærmest Storo krysset. Alle gratis og åpnes med SMS eller Recharges ladekort.",
+    "fixme": "Still there? Replaced by different brand?",
+    "name": "Recharge Storo storsenter",
+    "opening_hours": "24/7",
+    "operator": "Time Park AS / Recharge",
+    "parking:fee": "yes",
+    "ref:nobil": "1523",
+    "socket:type2": "5",
+    "socket:type2:output": "3.6kW",
+    "source": "nobil.no"
+  }
+},
+{
+  "type": "node",
+  "id": 1770693477,
+  "lat": 59.9113819,
+  "lon": 10.7766368,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "2",
+    "name": "Sverresgate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "72",
+    "socket:type2": "2",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770693737,
+  "lat": 59.9311292,
+  "lon": 10.7344267,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Brageveien 2",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "4696",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 1770694020,
+  "lat": 59.9139018,
+  "lon": 10.7289142,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "name": "Vestre Vika p-hus",
+    "opening_hours": "24/7",
+    "operator": "EuroPark AS",
+    "operator:wikidata": "Q5411568",
+    "operator:wikipedia": "no:EuroPark",
+    "parking:fee": "yes",
+    "ref:nobil": "997",
+    "socket:type2": "6",
+    "socket:type2:output": "22 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 2661870317,
+  "lat": 59.9067977,
+  "lon": 10.7384384,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "12",
+    "operator": "Oslo Kommune"
+  }
+},
+{
+  "type": "node",
+  "id": 3065074543,
+  "lat": 59.9307136,
+  "lon": 10.7529466,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "8",
+    "name": "Vøyensvingen",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "1570",
+    "socket:type2": "8",
+    "socket:type2:output": "7.4 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 3606945730,
+  "lat": 59.9366378,
+  "lon": 10.7549039,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "3",
+    "name": "Dannevigsveien",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "1855",
+    "socket:type2": "3",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 4344535848,
+  "lat": 59.9426206,
+  "lon": 10.7749155,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Frederik Glads gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "2503",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 4554153690,
+  "lat": 59.9114850,
+  "lon": 10.7122104,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "osiedlowa 6kW darmowa 1 miejsce"
+  }
+},
+{
+  "type": "node",
+  "id": 4568615016,
+  "lat": 59.9073382,
+  "lon": 10.7828992,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Vålerenggata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "yes",
+    "ref:nobil": "2519",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 4760520482,
+  "lat": 59.9092164,
+  "lon": 10.8037261,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Etterstadsletta",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2637",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 5210385479,
+  "lat": 59.9186766,
+  "lon": 10.7148570,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Gyldenløves gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "2504",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 5808132175,
+  "lat": 59.9424354,
+  "lon": 10.7615685,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "name": "Holmestrandgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "4797",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 5808132262,
+  "lat": 59.9455609,
+  "lon": 10.7608218,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "hybrid_car": "yes",
+    "name": "Badebakken",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3489",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872100,
+  "lat": 59.9267121,
+  "lon": 10.7338864,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "6",
+    "name": "Sofies gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2280",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872102,
+  "lat": 59.8899721,
+  "lon": 10.7780263,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "name": "Ekebergveien",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2639",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872103,
+  "lat": 59.9289400,
+  "lon": 10.7571700,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Ragde Charge",
+    "capacity": "9",
+    "check_date": "2025-11-16",
+    "name": "Ragde Charge Thorvald Meyers gate",
+    "parking:fee": "no",
+    "ref:nobil": "9457",
+    "socket:chademo": "1",
+    "socket:chademo:output": "100 kW",
+    "socket:type2_combo": "9",
+    "socket:type2_combo:output": "225 kW",
+    "website": "https://ragde.no/charge/"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872104,
+  "lat": 59.9215969,
+  "lon": 10.7189590,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Jørgen Moes gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2274",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872105,
+  "lat": 59.9120913,
+  "lon": 10.7550855,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "5",
+    "level": "0",
+    "name": "Galleriet Vest/Schweigaardsgate 4",
+    "opening_hours": "24/7",
+    "operator": "Europark/Galleriet Parkering AS",
+    "parking:fee": "yes",
+    "ref:nobil": "4945",
+    "socket:type2": "5",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872108,
+  "lat": 59.9143432,
+  "lon": 10.7194236,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "36",
+    "location": "underground",
+    "name": "Recharge Solli p-hus",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "2105",
+    "ref:recharge": "1468",
+    "socket:type2": "36",
+    "socket:type2:output": "22 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872119,
+  "lat": 59.9321783,
+  "lon": 10.7246889,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Schwachs gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "2521",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872123,
+  "lat": 59.9459374,
+  "lon": 10.7241343,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "15",
+    "name": "Vestgrensa studentby",
+    "opening_hours": "24/7",
+    "operator": "Studentsamskipnaden i Oslo og Akershus",
+    "parking:fee": "yes",
+    "ref:nobil": "4988",
+    "socket:type2": "15",
+    "socket:type2:output": "11 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872125,
+  "lat": 59.9302600,
+  "lon": 10.7353452,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Sofies gate Brageveien",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "2518",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872129,
+  "lat": 59.9290075,
+  "lon": 10.7504957,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "5",
+    "name": "Kiellands p-hus",
+    "opening_hours": "24/7",
+    "operator": "Q-Park",
+    "operator:wikidata": "Q1127798",
+    "parking:fee": "yes",
+    "ref:nobil": "4661",
+    "socket:type2": "5",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872130,
+  "lat": 59.9235174,
+  "lon": 10.7014694,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "10",
+    "hybrid_car": "yes",
+    "name": "Vigelandsmuseet p-plass",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3595",
+    "socket:type2": "10",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872132,
+  "lat": 59.9405763,
+  "lon": 10.7988630,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "6",
+    "name": "Refstad allé (Aker sykehus)",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2517",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872141,
+  "lat": 59.9090523,
+  "lon": 10.7401693,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "hgv": "yes",
+    "name": "Revierstredet",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2638",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872144,
+  "lat": 59.9254159,
+  "lon": 10.7680018,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "check_date": "2025-12-13",
+    "name": "Gøteborggata II",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2505",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872149,
+  "lat": 59.9111617,
+  "lon": 10.8207457,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "7",
+    "name": "Recharge ODI Taxi Bryn",
+    "opening_hours": "24/7",
+    "parking:fee": "no",
+    "ref:nobil": "30644",
+    "ref:nobil_ocpi": "NO#REC#18",
+    "ref:recharge": "1704",
+    "socket:chademo": "3",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "4",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "3",
+    "socket:type2_combo:output": "50 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872152,
+  "lat": 59.9318143,
+  "lon": 10.7644199,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "hybrid_car": "yes",
+    "name": "Oskar Braathens gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3341",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872153,
+  "lat": 59.9191723,
+  "lon": 10.7579165,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Leirfallsgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2513",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872154,
+  "lat": 59.9119362,
+  "lon": 10.7620073,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "10",
+    "name": "Grønland torg p-hus",
+    "opening_hours": "24/7",
+    "operator": "Grønnland Torg Parkering AS",
+    "parking:fee": "yes",
+    "ref:nobil": "4946",
+    "socket:type2": "10",
+    "socket:type2:output": "7.4 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872155,
+  "lat": 59.9197845,
+  "lon": 10.7338520,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "2",
+    "name": "Welhavens gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "58",
+    "socket:type2": "2",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872158,
+  "lat": 59.9025192,
+  "lon": 10.7719255,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Alnafetgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo Kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2016",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872161,
+  "lat": 59.9022478,
+  "lon": 10.7553485,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "12",
+    "name": "Europark Sørenga",
+    "opening_hours": "24/7",
+    "operator": "EuroPark AS",
+    "parking:fee": "yes",
+    "ref:nobil": "2195",
+    "socket:type2": "12",
+    "socket:type2:output": "22 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872163,
+  "lat": 59.9229578,
+  "lon": 10.7988159,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "6",
+    "hybrid_car": "yes",
+    "name": "St. Jørgens vei",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "3342",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872164,
+  "lat": 59.9155670,
+  "lon": 10.7134364,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "hybrid_car": "yes",
+    "name": "Nils Juels gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "3492",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872165,
+  "lat": 59.9241515,
+  "lon": 10.7562787,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Steenstrups gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "1983",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872167,
+  "lat": 59.9437849,
+  "lon": 10.7707071,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "3",
+    "name": "Sandakerveien 78",
+    "opening_hours": "24/7",
+    "operator": "Q-Park",
+    "operator:wikidata": "Q1127798",
+    "operator:wikipedia": "en:Q-Park",
+    "parking:fee": "yes",
+    "ref:nobil": "4662",
+    "socket:type2": "3",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872172,
+  "lat": 59.8988800,
+  "lon": 10.7845000,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "hybrid_car": "yes",
+    "name": "Røhrtsvei",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3493",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872173,
+  "lat": 59.9075714,
+  "lon": 10.8185176,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Bryn p-plass",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "3155",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018872180,
+  "lat": 59.9129654,
+  "lon": 10.7888930,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "10",
+    "hybrid_car": "yes",
+    "name": "Rolf Hofmos gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "3614",
+    "socket:type2": "10",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875288,
+  "lat": 59.9181830,
+  "lon": 10.7359012,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "St. Olavs Gate 27",
+    "opening_hours": "24/7",
+    "operator": "Q-Park",
+    "operator:wikidata": "Q1127798",
+    "operator:wikipedia": "en:Q-Park",
+    "parking:fee": "yes",
+    "ref:nobil": "4663",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875289,
+  "lat": 59.9228230,
+  "lon": 10.7159614,
+  "tags": {
+    "access": "customers",
+    "amenity": "charging_station",
+    "capacity": "2",
+    "name": "Løvenskiolds gate 26",
+    "opening_hours": "24/7",
+    "operator": "Kiwi Briskeby",
+    "parking:fee": "no",
+    "ref:nobil": "4255",
+    "socket:type2": "2",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875290,
+  "lat": 59.9320573,
+  "lon": 10.7305047,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Pilestredet",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "2516",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875293,
+  "lat": 59.9357895,
+  "lon": 10.7680889,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Krebs gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2512",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875294,
+  "lat": 59.8800600,
+  "lon": 10.7736660,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "5",
+    "name": "Recharge YX 7-Eleven Bekkelaget",
+    "opening_hours": "24/7",
+    "parking:fee": "no",
+    "ref:nobil": "42440",
+    "ref:nobil_ocpi": "NO#REC#104",
+    "ref:recharge": "2115",
+    "socket:chademo": "5",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "5",
+    "socket:type2_combo:output": "150 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875298,
+  "lat": 59.9245077,
+  "lon": 10.7246505,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "2",
+    "check_date": "2025-08-19",
+    "name": "Bogstadsveien",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "2497",
+    "socket:type2": "2",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875299,
+  "lat": 59.9319017,
+  "lon": 10.7817091,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "check_date": "2025-09-03",
+    "hybrid_car": "yes",
+    "name": "Båhusveien. Oslo",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3494",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875303,
+  "lat": 59.9277564,
+  "lon": 10.7704522,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "name": "Stockholmgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "yes",
+    "ref:nobil": "2694",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875305,
+  "lat": 59.9146700,
+  "lon": 10.7903000,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Gladengveien 3B",
+    "opening_hours": "24/7",
+    "operator": "Ragde Eiendom",
+    "parking:fee": "yes",
+    "ref:nobil": "4262",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875308,
+  "lat": 59.9258030,
+  "lon": 10.7148830,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "26",
+    "fee": "yes",
+    "name": "Recharge Frogner",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "18530",
+    "ref:nobil_ocpi": "NO#REC#278",
+    "ref:recharge": "551",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "16",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "10",
+    "socket:type2_combo:output": "225 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875309,
+  "lat": 59.9074035,
+  "lon": 10.7439263,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "hgv": "yes",
+    "name": "Myntgata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "1885",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875314,
+  "lat": 59.9192124,
+  "lon": 10.8110810,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "8",
+    "name": "Karl Staaffs vei",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2510",
+    "socket:type2": "8",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875316,
+  "lat": 59.9203233,
+  "lon": 10.7847843,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "check_date": "2025-08-28",
+    "name": "Kaare Røddes plass",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "2508",
+    "socket:type2": "6",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875317,
+  "lat": 59.9233125,
+  "lon": 10.7517073,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "103",
+    "covered": "yes",
+    "level": "0",
+    "name": "Recharge Vulkan p-hus",
+    "opening_hours": "24/7",
+    "parking:fee": "no",
+    "ref:nobil": "3805",
+    "ref:nobil_ocpi": "NO#REC#31",
+    "ref:recharge": "31",
+    "socket:chademo": "2",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "95",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "8",
+    "socket:type2_combo:output": "150 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875321,
+  "lat": 59.9200800,
+  "lon": 10.7066100,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Eckersbergs gate/Frognerveien",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "2499",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875322,
+  "lat": 59.9288111,
+  "lon": 10.7099677,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "2",
+    "description": "Q-Park Colosseum P-hus beliggende i plan K1. Start lading med SMS eller easypark app.",
+    "fee": "yes",
+    "fixme": "Still there? Replaced by different brand?",
+    "name": "Essendrops gate 7",
+    "opening_hours": "24/7",
+    "operator": "Easypark",
+    "parking:fee": "yes",
+    "ref:nobil": "3746",
+    "socket:type2": "2",
+    "socket:type2:output": "22kW",
+    "source": "nobil.no"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875323,
+  "lat": 59.9324576,
+  "lon": 10.7875627,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "8",
+    "hybrid_car": "yes",
+    "name": "Lørenveien 11",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3282",
+    "socket:type2": "8",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875326,
+  "lat": 59.9120884,
+  "lon": 10.7704077,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "4",
+    "check_date": "2026-03-07",
+    "name": "Borggata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "no",
+    "ref:nobil": "2498",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875327,
+  "lat": 59.9155308,
+  "lon": 10.7102459,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "10",
+    "name": "Gabels gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "4762",
+    "socket:type2": "10",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875333,
+  "lat": 59.9288326,
+  "lon": 10.7099234,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "30",
+    "name": "Colosseum p-hus",
+    "opening_hours": "24/7",
+    "operator": "Q-Park",
+    "operator:wikidata": "Q1127798",
+    "parking:fee": "yes",
+    "ref:nobil": "3208",
+    "socket:type2": "30",
+    "socket:type2:output": "22 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875336,
+  "lat": 59.9390514,
+  "lon": 10.7774644,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "12",
+    "name": "Hans Nielsens Hauges gate 44",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3183",
+    "socket:type2": "12",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875340,
+  "lat": 59.9253092,
+  "lon": 10.8093397,
+  "tags": {
+    "access": "customers",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "5",
+    "name": "Digiplex",
+    "opening_hours": "24/7",
+    "operator": "Digiplex",
+    "parking:fee": "no",
+    "ref:nobil": "3180",
+    "socket:type2": "5",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875348,
+  "lat": 59.9141528,
+  "lon": 10.7702064,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Sørligata",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "parking:fee": "yes",
+    "ref:nobil": "1851",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875350,
+  "lat": 59.9190671,
+  "lon": 10.6923126,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "name": "Drammensbanen",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "1884",
+    "socket:type2": "4",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875353,
+  "lat": 59.9119019,
+  "lon": 10.7619899,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "25",
+    "name": "Galleriet Øst p-hus",
+    "opening_hours": "24/7",
+    "operator": "EuroPark AS",
+    "operator:wikidata": "Q5411568",
+    "operator:wikipedia": "no:EuroPark",
+    "parking:fee": "yes",
+    "ref:nobil": "180",
+    "socket:type2": "25",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875362,
+  "lat": 59.9183004,
+  "lon": 10.7741468,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "10",
+    "name": "Recharge Tøyen",
+    "parking:fee": "no",
+    "ref:nobil": "69934",
+    "ref:nobil_ocpi": "NO#REC#180",
+    "ref:recharge": "314",
+    "socket:chademo": "2",
+    "socket:chademo:output": "75 kW",
+    "socket:type2_combo": "10",
+    "socket:type2_combo:output": "200 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875363,
+  "lat": 59.9350520,
+  "lon": 10.7663106,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "8",
+    "hybrid_car": "yes",
+    "name": "Omsens gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "parking:fee": "no",
+    "ref:nobil": "3350",
+    "socket:type2": "8",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6018875370,
+  "lat": 59.9198619,
+  "lon": 10.8063216,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "5",
+    "name": "Vålerenga p-hus",
+    "opening_hours": "24/7",
+    "operator": "Q-Park",
+    "parking:fee": "yes",
+    "ref:nobil": "4664",
+    "socket:type2": "5",
+    "socket:type2:output": "3.6 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6660008986,
+  "lat": 59.9264346,
+  "lon": 10.7670381,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 6772591666,
+  "lat": 59.9481000,
+  "lon": 10.7717600,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Mer",
+    "brand:wikidata": "Q100821564",
+    "capacity": "15",
+    "name": "Mer Storotunet",
+    "operator:wikidata": "Q100821564",
+    "parking:fee": "no",
+    "ref:mer": "563",
+    "ref:nobil": "5197",
+    "ref:nobil_ocpi": "NO#MER#C549A013-24D8-E811-A95F-000D3A29B5DE",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "11",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "4",
+    "socket:type2_combo:output": "50 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 6997232317,
+  "lat": 59.9288782,
+  "lon": 10.7506022,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Circle K",
+    "capacity": "10",
+    "name": "Circle K Kiellands plass",
+    "parking:fee": "no",
+    "ref:nobil": "71097",
+    "ref:nobil_ocpi": "NO#CKE#b5f845c1-4146-42dc-abcd-2d32eb134ef4",
+    "socket:chademo": "2",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "10",
+    "socket:type2_combo:output": "400 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 7424450728,
+  "lat": 59.9117707,
+  "lon": 10.8109311,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Circle K",
+    "capacity": "7",
+    "name": "Circle K Brynseng",
+    "parking:fee": "no",
+    "ref:circlekcharge": "54742",
+    "ref:nobil": "71085",
+    "ref:nobil_ocpi": "NO#CKE#acf930b1-0c71-4cc7-81a4-52a0eeb3b1f4",
+    "socket:type2_combo": "7",
+    "socket:type2_combo:output": "400 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 9045470252,
+  "lat": 59.9438811,
+  "lon": 10.7723670,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "8",
+    "fee": "yes",
+    "name": "Birch-Reichenwalds gate",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "socket:type2": "8",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "415",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 9775169923,
+  "lat": 59.9391930,
+  "lon": 10.7734492,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "6",
+    "operator": "Schneider Electric"
+  }
+},
+{
+  "type": "node",
+  "id": 11109151307,
+  "lat": 59.9201491,
+  "lon": 10.7689959,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity": "2",
+    "check_date": "2025-12-13"
+  }
+},
+{
+  "type": "node",
+  "id": 11144924279,
+  "lat": 59.8803142,
+  "lon": 10.7733648,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Uno-X",
+    "capacity": "4",
+    "covered": "yes",
+    "fee": "yes",
+    "name": "Uno-X Bekkelaget",
+    "parking:fee": "no",
+    "ref:nobil": "43525",
+    "ref:nobil_ocpi": "DK#MON#s399727",
+    "socket:type2_combo": "4",
+    "socket:type2_combo:output": "400 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11146764721,
+  "lat": 59.8959600,
+  "lon": 10.8006300,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Mer",
+    "brand:wikidata": "Q100821564",
+    "capacity": "8",
+    "name": "Mer Ryen Energistasjon",
+    "operator": "Mer",
+    "operator:wikidata": "Q100821564",
+    "parking:fee": "no",
+    "ref:mer": "1096",
+    "ref:nobil": "16034",
+    "ref:nobil_ocpi": "NO#MER#BD07AA80-76E5-EA11-A817-000D3A20F3F8",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "8",
+    "socket:type2_combo:output": "150 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11169096543,
+  "lat": 59.9129350,
+  "lon": 10.7321750,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Eviny",
+    "brand:wikidata": "Q4891601",
+    "capacity": "4",
+    "name": "Stella Olav Vs Gate",
+    "note": "Only for taxi",
+    "operator": "STELLA ENERGY NORWAY AS",
+    "owner": "Stella Norway",
+    "parking:fee": "no",
+    "ref:nobil": "7359",
+    "ref:nobil_ocpi": "DK#MON#s824394",
+    "socket:type2_combo": "4",
+    "socket:type2_combo:output": "300 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11172579967,
+  "lat": 59.8945658,
+  "lon": 10.8049960,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "14",
+    "name": "Recharge Esso Ryen",
+    "parking:fee": "no",
+    "ref:nobil": "42494",
+    "ref:nobil_ocpi": "NO#REC#379",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "14",
+    "socket:type2_combo:output": "300 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11172579968,
+  "lat": 59.8964069,
+  "lon": 10.7551847,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "6",
+    "name": "Recharge Grønlia",
+    "note": "HGV only",
+    "parking:fee": "no",
+    "ref:nobil": "43674",
+    "ref:nobil_ocpi": "NO#REC#946",
+    "socket:chademo": "1",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "300 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11172579969,
+  "lat": 59.9104729,
+  "lon": 10.7915639,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "6",
+    "name": "Recharge St1 Etterstad",
+    "parking:fee": "no",
+    "ref:nobil": "42496",
+    "ref:nobil_ocpi": "NO#REC#381",
+    "socket:chademo": "1",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "225 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11172579973,
+  "lat": 59.9101224,
+  "lon": 10.7210818,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Recharge",
+    "capacity": "8",
+    "name": "Recharge Filipstad",
+    "parking:fee": "no",
+    "ref:nobil": "42513",
+    "ref:nobil_ocpi": "NO#REC#407",
+    "socket:chademo": "8",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "8",
+    "socket:type2_combo:output": "150 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11172579975,
+  "lat": 59.9471482,
+  "lon": 10.7600248,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "3",
+    "name": "Recharge St1 Bjølsen",
+    "parking:fee": "no",
+    "ref:nobil": "42497",
+    "ref:nobil_ocpi": "NO#REC#382",
+    "socket:chademo": "1",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "3",
+    "socket:type2_combo:output": "300 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11190912520,
+  "lat": 59.9257978,
+  "lon": 10.7739280,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Kople",
+    "capacity": "6",
+    "check_date": "2025-06-27",
+    "name": "Kople Carl Berner Oslo",
+    "parking:fee": "no",
+    "ref:nobil": "39588",
+    "ref:nobil_ocpi": "NO#KPE#812",
+    "socket:chademo": "2",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "100 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11190912521,
+  "lat": 59.9097057,
+  "lon": 10.7187228,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Kople",
+    "capacity": "2",
+    "name": "Kople DB Schenker Filipstad",
+    "parking:fee": "no",
+    "ref:nobil": "39618",
+    "ref:nobil_ocpi": "NO#KPE#1195",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:output": "180 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11190912522,
+  "lat": 59.9094890,
+  "lon": 10.7175949,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Kople",
+    "brand:wikidata": "Q126708777",
+    "capacity": "2",
+    "image": "https://photos.app.goo.gl/MgrN9MpF4rEZBCSA8",
+    "name": "Kople DHL Filipstad",
+    "parking:fee": "no",
+    "ref:nobil": "39600",
+    "ref:nobil_ocpi": "NO#KPE#913",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:output": "180 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11190912523,
+  "lat": 59.9092339,
+  "lon": 10.7164342,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Kople",
+    "brand:wikidata": "Q126708777",
+    "capacity": "2",
+    "name": "Kople Posten Filipstad",
+    "parking:fee": "no",
+    "ref:nobil": "39537",
+    "ref:nobil_ocpi": "NO#KPE#249",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:output": "180 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 11568968269,
+  "lat": 59.8940851,
+  "lon": 10.8119422,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "Oslo kommune, ladestasjoner"
+  }
+},
+{
+  "type": "node",
+  "id": 11809926714,
+  "lat": 59.9310842,
+  "lon": 10.7108619,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "10"
+  }
+},
+{
+  "type": "node",
+  "id": 12734694318,
+  "lat": 59.8971637,
+  "lon": 10.8023390,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "E.ON",
+    "capacity": "2",
+    "name": "E.ON Ryen",
+    "parking:fee": "no",
+    "ref:nobil": "43038",
+    "socket:chademo": "1",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:output": "300 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 12751888001,
+  "lat": 59.9364949,
+  "lon": 10.7675009,
+  "tags": {
+    "amenity": "charging_station",
+    "email": "postmottak@bym.oslo.kommune.no",
+    "name": "Agathe Grøndahls gate",
+    "opening_hours": "24/7",
+    "operator": "Oslo kommune",
+    "phone": "+4723482030",
+    "website": "https://www.oslo.kommune.no/"
+  }
+},
+{
+  "type": "node",
+  "id": 12755217974,
+  "lat": 59.9067500,
+  "lon": 10.7961400,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Ragde Charge",
+    "capacity": "6",
+    "name": "Ragde Charge Rema 1000 Etterstad",
+    "parking:fee": "no",
+    "ref:nobil": "11771",
+    "ref:nobil_ocpi": "NL#EVB#d4e0d0f4-7746-11ed-afb8-42010aa40fc0",
+    "socket:type2": "4",
+    "socket:type2:output": "22 kW",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:output": "200 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 12776837873,
+  "lat": 59.9460061,
+  "lon": 10.7772270,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Circle K",
+    "capacity": "4",
+    "name": "Circle K Storo",
+    "parking:fee": "no",
+    "ref:nobil": "71106",
+    "ref:nobil_ocpi": "NO#CKE#bf00c5be-53fd-42e8-87cf-086220f2c3ff",
+    "socket:chademo": "1",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "4",
+    "socket:type2_combo:output": "300 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 12776837874,
+  "lat": 59.9106839,
+  "lon": 10.8201727,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Circle K",
+    "capacity": "12",
+    "name": "Circle K Bryn",
+    "parking:fee": "no",
+    "ref:nobil": "70994",
+    "ref:nobil_ocpi": "NO#CKE#5b185849-7838-4e21-9eb0-0f02937b7fa6",
+    "socket:type2_combo": "12",
+    "socket:type2_combo:output": "400 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 12776895133,
+  "lat": 59.9323956,
+  "lon": 10.7219584,
+  "tags": {
+    "amenity": "charging_station",
+    "branch": "Marienlyst",
+    "brand": "St1 Charge",
+    "brand:wikidata": "Q7592214",
+    "capacity": "12",
+    "car_wash": "yes",
+    "food": "yes",
+    "fuel:electricity": "yes",
+    "name": "St1 Lading Marienlyst",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "parking:fee": "no",
+    "phone": "+47 47 75 62 53",
+    "ref": "9007",
+    "ref:nobil": "44388",
+    "ref:nobil_ocpi": "NO#ST1#86",
+    "socket:type2_combo": "12",
+    "socket:type2_combo:output": "400 kW",
+    "website": "https://st1.no/stasjon/marienlyst"
+  }
+},
+{
+  "type": "node",
+  "id": 12776895137,
+  "lat": 59.9470272,
+  "lon": 10.7597621,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "St1 Charge",
+    "capacity": "6",
+    "name": "St1 Lading Bjølsen",
+    "parking:fee": "no",
+    "ref:nobil": "44397",
+    "ref:nobil_ocpi": "NO#ST1#98",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "400 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 12786901427,
+  "lat": 59.9314300,
+  "lon": 10.7933000,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Mer",
+    "capacity": "5",
+    "name": "Mer Peter Møllers Vei",
+    "parking:fee": "no",
+    "ref:nobil": "30177",
+    "ref:nobil_ocpi": "NO#MER#274014B5-A992-EE11-BE37-6045BD905AE7",
+    "socket:chademo": "3",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "5",
+    "socket:type2_combo:output": "400 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 12798595874,
+  "lat": 59.9222595,
+  "lon": 10.7503422,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "2",
+    "name": "Recharge Maridalsveien",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "42432",
+    "ref:nobil_ocpi": "NO#REC#1084",
+    "socket:chademo": "2",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "200 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 12810007061,
+  "lat": 59.9440200,
+  "lon": 10.7590300,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "capacity": "8",
+    "name": "Recharge Bjølsen Vest",
+    "parking:fee": "no",
+    "ref:nobil": "18501",
+    "ref:nobil_ocpi": "NO#REC#65",
+    "socket:chademo": "3",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "2",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "150 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 12840612438,
+  "lat": 59.9241472,
+  "lon": 10.7261681,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Tesla",
+    "brand:wikidata": "Q478214",
+    "capacity": "16",
+    "fee": "yes",
+    "name": "Tesla Bogstadveien Supercharger",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "parking:fee": "yes",
+    "ref:nobil": "21580",
+    "ref:tesla": "301057",
+    "socket:type2_combo": "16",
+    "socket:type2_combo:output": "250 kW",
+    "website": "https://www.tesla.com/findus/location/supercharger/301057"
+  }
+},
+{
+  "type": "node",
+  "id": 12944179607,
+  "lat": 59.9167125,
+  "lon": 10.7491134,
+  "tags": {
+    "access": "permit",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity:motorcar": "4",
+    "image": "https://photos.app.goo.gl/vsqaLmSYmiESXuLeA",
+    "name": "LADESTASJON FOR TAXI"
+  }
+},
+{
+  "type": "node",
+  "id": 14128990648,
+  "lat": 59.9258118,
+  "lon": 10.7148493,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "26",
+    "fee": "yes",
+    "name": "Recharge Frogner",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "18530",
+    "ref:nobil_ocpi": "NO#REC#278",
+    "ref:recharge": "551",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "16",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "10",
+    "socket:type2_combo:output": "225 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14128990649,
+  "lat": 59.9258283,
+  "lon": 10.7147729,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "26",
+    "fee": "yes",
+    "name": "Recharge Frogner",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "18530",
+    "ref:nobil_ocpi": "NO#REC#278",
+    "ref:recharge": "551",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "16",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "10",
+    "socket:type2_combo:output": "225 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14128990650,
+  "lat": 59.9257594,
+  "lon": 10.7151620,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "26",
+    "fee": "yes",
+    "name": "Recharge Frogner",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "18530",
+    "ref:nobil_ocpi": "NO#REC#278",
+    "ref:recharge": "551",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "16",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "10",
+    "socket:type2_combo:output": "225 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14128990651,
+  "lat": 59.9257182,
+  "lon": 10.7151209,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "26",
+    "fee": "yes",
+    "name": "Recharge Frogner",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "18530",
+    "ref:nobil_ocpi": "NO#REC#278",
+    "ref:recharge": "551",
+    "socket:chademo": "4",
+    "socket:chademo:output": "50 kW",
+    "socket:type2": "16",
+    "socket:type2:output": "11 kW",
+    "socket:type2_combo": "10",
+    "socket:type2_combo:output": "225 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14129030578,
+  "lat": 59.9222337,
+  "lon": 10.7503192,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "2",
+    "name": "Recharge Maridalsveien",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "42432",
+    "ref:nobil_ocpi": "NO#REC#1084",
+    "socket:chademo": "2",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "200 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14129030579,
+  "lat": 59.9222896,
+  "lon": 10.7503436,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "2",
+    "name": "Recharge Maridalsveien",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "42432",
+    "ref:nobil_ocpi": "NO#REC#1084",
+    "socket:chademo": "2",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "200 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14129030580,
+  "lat": 59.9223202,
+  "lon": 10.7503419,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "2",
+    "name": "Recharge Maridalsveien",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "42432",
+    "ref:nobil_ocpi": "NO#REC#1084",
+    "socket:chademo": "2",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "200 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14129030581,
+  "lat": 59.9223482,
+  "lon": 10.7503488,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "2",
+    "name": "Recharge Maridalsveien",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "42432",
+    "ref:nobil_ocpi": "NO#REC#1084",
+    "socket:chademo": "2",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "200 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14129030582,
+  "lat": 59.9223717,
+  "lon": 10.7503610,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Recharge",
+    "brand:wikidata": "Q126540050",
+    "capacity": "2",
+    "name": "Recharge Maridalsveien",
+    "operator": "Recharge",
+    "parking:fee": "no",
+    "ref:nobil": "42432",
+    "ref:nobil_ocpi": "NO#REC#1084",
+    "socket:chademo": "2",
+    "socket:chademo:output": "50 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "200 kW",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14135696129,
+  "lat": 59.9126117,
+  "lon": 10.7119260,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "fee": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 14135696130,
+  "lat": 59.9125795,
+  "lon": 10.7118796,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "fee": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1358297529,
+  "center": {
+    "lat": 59.9276528,
+    "lon": 10.8098188
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Circle K",
+    "capacity": "14",
+    "name": "Circle K Økern",
+    "parking:fee": "no",
+    "ref:nobil": "71004",
+    "ref:nobil_ocpi": "NO#CKE#64cf9f37-5099-49e9-8b1f-fdb66c1956d9",
+    "socket:chademo": "4",
+    "socket:chademo:output": "62 kW",
+    "socket:type2_combo": "14",
+    "socket:type2_combo:output": "400 kW"
+  }
+},
+{
+  "type": "way",
+  "id": 1391349205,
+  "center": {
+    "lat": 59.9137324,
+    "lon": 10.7842277
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "12",
+    "fee": "yes",
+    "operator": "Oslo kommune",
+    "operator:wikidata": "Q5245991",
+    "socket:type2:output": "7.2 kW"
+  }
+}
+
+  ]
+}
